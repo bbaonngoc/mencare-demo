@@ -1,0 +1,27 @@
+.surface {
+  background: linear-gradient(145deg, #ffffff, #f5f7fb);
+  border: 1px solid rgba(4, 65, 120, 0.08);
+  box-shadow: 0 18px 40px rgba(5, 26, 52, 0.08);
+  backdrop-filter: blur(4px);
+}
+
+.grid-overlay {
+  background-image: linear-gradient(rgba(4, 65, 120, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(4, 65, 120, 0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.watermark {
+  position: fixed;
+  inset: 0;
+  background-repeat: no-repeat;
+  background-position: center 14%;
+  background-size: 520px auto;
+  opacity: 1;
+  filter: blur(3px);
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  z-index: 0;
+}
